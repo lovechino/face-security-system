@@ -1,11 +1,18 @@
 import requests
 # from config import TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
+BOT = os.getenv("TELEGRAM_BOT_TOKEN")
+ID = os.getenv("TELEGRAM_CHAT_ID")
 
 def send_telegram_alert(
         image_url
         ):
-    TELEGRAM_BOT_TOKEN = '8035108620:AAHXChbPKgxsh_j069fo3A3JGt3U1AnpkUo'
-    TELEGRAM_CHAT_ID = '-1003660814029'
+    TELEGRAM_BOT_TOKEN = BOT
+    TELEGRAM_CHAT_ID = ID
     # caption = f"🚨 Người lạ tại camera {camera_code}"
     r = requests.post(
         f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendPhoto",
