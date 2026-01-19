@@ -1,0 +1,8 @@
+insightface>=0.7.3
+onnx==1.14.1
+onnxruntime>=1.16.0
+opencv-python
+numpy
+faiss-cpu
+fastapi
+uvicorn
